@@ -22,7 +22,7 @@
 | Akamai Bot Manager | [akamai-bot-manager-pure-python](https://github.com/zcx2077/akamai-bot-manager-pure-python) | `sensor_data` / `_abck` / `dvc` 纯算、build 轮换、IP 信任度、纯算 ~7ms |
 | GeeTest 极验 | [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol) | v4 图标点选 90%、v3 文字点选 13/13、OpenCV 各向异性匹配、click_w |
 | 抖音七神 | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404、`x-helios`、`x-medusa` 端到端纯算，真机逐字节对齐 |
-| 抖音滑块 | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App 端 adb + OpenCV + evdev 多点触控；Web 端 rmc-captcha 纯协议 |
+| 抖音滑块 | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web 双端纯算 + 补环境：BdTuring / rmc-captcha 协议、环境字段对齐、`captchaBody` |
 
 ### 常见问题入口
 
@@ -30,11 +30,11 @@
 - **Akamai**：`_abck` 一直是 `-1`；`sensor_data` 解码失败；564 / 576 / 588 / 616；build 轮换 → [akamai-bot-manager-pure-python](https://github.com/zcx2077/akamai-bot-manager-pure-python)
 - **GeeTest**：v4 图标点选 NCC 低分 / 拉伸 / `forbidden`；v3 文字点选 `click_w` / 提示字数 2–4 → [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - **抖音七神**：`x-gorgon` 8404 对不上；`q + cp` 签名；40.8 → 41.6 升级差异；`x-medusa` 对齐 → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
-- **抖音滑块**：App 端 `5014` / `5009` / 超时 / 只换图；Web 端 `rmc-captcha` `captchaBody` → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
+- **抖音滑块**：App / Web 双端均为纯算 + 补环境；`5014` / `VerifyErr` / 环境字段不一致 / 版本差异 → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
 
 ### 关键词
 
-`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `pure Python` · `reverse engineering` · `环境指纹`
+`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `补环境` · `pure Python` · `reverse engineering` · `环境指纹`
 
 ### 更多项目
 
@@ -73,7 +73,7 @@ Each area lives in its own repository for keyword discoverability; this page is 
 | Akamai Bot Manager | [akamai-bot-manager-pure-python](https://github.com/zcx2077/akamai-bot-manager-pure-python) | Pure-Python `sensor_data` / `_abck` / `dvc`, build rotation, IP trust, ~7ms calculation |
 | GeeTest | [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol) | v4 icon click 90%, v3 word click 13/13, OpenCV anisotropic matching, click_w |
 | Douyin Qishen | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404, `x-helios`, `x-medusa` end-to-end pure Python, byte-for-byte device alignment |
-| Douyin slider | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App: adb + OpenCV + evdev multi-touch; Web: rmc-captcha pure protocol |
+| Douyin slider | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web: pure protocol + environment patching; BdTuring / rmc-captcha, environment fields, captchaBody |
 
 ### Quick problem index
 
@@ -81,11 +81,11 @@ Each area lives in its own repository for keyword discoverability; this page is 
 - **Akamai**: `_abck` stays `-1`; `sensor_data` decode fails; 564 / 576 / 588 / 616; build rotation → [akamai-bot-manager-pure-python](https://github.com/zcx2077/akamai-bot-manager-pure-python)
 - **GeeTest**: v4 icon click low NCC / stretch / `forbidden`; v3 word click `click_w` / 2–4 prompt chars → [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - **Douyin Qishen**: `x-gorgon` 8404 mismatch; `q + cp` signing; 40.8 → 41.6 changes; `x-medusa` alignment → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
-- **Douyin slider**: App `5014` / `5009` / timeout / silent refresh; Web `rmc-captcha` `captchaBody` → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
+- **Douyin slider**: App / Web pure protocol + environment patching; `5014` / VerifyErr / environment field mismatch / version differences → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
 
 ### Keywords
 
-`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `pure Python` · `reverse engineering` · `fingerprint`
+`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `environment patching` · `pure Python` · `reverse engineering` · `fingerprint`
 
 ### More repositories
 
