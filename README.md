@@ -8,13 +8,13 @@
 
 > Web 风控 / 验证码协议研究，喜欢把“必须跑浏览器”的流程压成纯 Python。
 
-- 关注方向：Imperva reese84、Akamai Bot Manager、GeeTest（v3 / v4）、抖音七神、抖音滑块（App / Web）
+- 关注方向：Imperva reese84、Akamai Bot Manager、GeeTest（v3 / v4）、抖音七神、抖音滑块（App / Web）、TikTok 滑块（App / Web）
 - 技术偏好：能纯协议就不上浏览器；重协议还原、指纹一致性、稳定性与延迟
 - 技术交流：QQ `262076739`（备注 GitHub 即可）
 
 ### 专题仓库
 
-内容按方向拆成 5 个独立仓库，方便按关键词检索；本页作为统一入口。
+内容按方向拆成 6 个独立仓库，方便按关键词检索；本页作为统一入口。
 
 | 方向 | 仓库 | 你会看到 |
 |---|---|---|
@@ -23,6 +23,7 @@
 | GeeTest 极验 | [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol) | v4 图标点选 90%、v3 文字点选 13/13、OpenCV 各向异性匹配、click_w |
 | 抖音七神 | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404、`x-helios`、`x-medusa` 端到端纯算，真机逐字节对齐 |
 | 抖音滑块 | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web 双端纯算 + 补环境：BdTuring / rmc-captcha 协议、环境字段对齐、`captchaBody` |
+| TikTok 滑块 | [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web) | App OEC / H5 1128 / Web Shop 三路纯算 + 补环境、`captchaBody`、缺口识别、单发 ~1.5–2.2s |
 
 ### 常见问题入口
 
@@ -31,10 +32,11 @@
 - **GeeTest**：v4 图标点选 NCC 低分 / 拉伸 / `forbidden`；v3 文字点选 `click_w` / 提示字数 2–4 → [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - **抖音七神**：`x-gorgon` 8404 对不上；`q + cp` 签名；40.8 → 41.6 升级差异；`x-medusa` 对齐 → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - **抖音滑块**：App / Web 双端均为纯算 + 补环境；`5014` / `VerifyErr` / 环境字段不一致 / 版本差异 → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
+- **TikTok 滑块**：App 1233 / H5 1128 / Web Shop；`500 VerifyErr` / `captchaBody` / 缺口偏几像素 / Web `X-Bogus` / 环境字段不一致 → [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web)
 
 ### 关键词
 
-`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `补环境` · `pure Python` · `reverse engineering` · `环境指纹`
+`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `TikTok 滑块` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `补环境` · `pure Python` · `reverse engineering` · `环境指纹`
 
 ### 更多项目
 
@@ -59,7 +61,7 @@
 
 > Web risk-control / CAPTCHA protocol research. I like turning workflows that "require a browser" into pure Python.
 
-- Focus: Imperva reese84, Akamai Bot Manager, GeeTest (v3 / v4), Douyin "Qishen" signing, Douyin slider (App / Web)
+- Focus: Imperva reese84, Akamai Bot Manager, GeeTest (v3 / v4), Douyin "Qishen" signing, Douyin slider (App / Web), TikTok slider (App / Web)
 - Preferences: pure protocol over browser; care about protocol fidelity, fingerprint consistency, stability, and latency
 - Technical exchange: QQ `262076739` (just mention GitHub)
 
@@ -74,6 +76,7 @@ Each area lives in its own repository for keyword discoverability; this page is 
 | GeeTest | [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol) | v4 icon click 90%, v3 word click 13/13, OpenCV anisotropic matching, click_w |
 | Douyin Qishen | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404, `x-helios`, `x-medusa` end-to-end pure Python, byte-for-byte device alignment |
 | Douyin slider | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web: pure protocol + environment patching; BdTuring / rmc-captcha, environment fields, captchaBody |
+| TikTok slider | [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web) | App OEC / H5 1128 / Web Shop pure protocol + environment patching, captchaBody, gap detection, ~1.5–2.2s single shot |
 
 ### Quick problem index
 
@@ -82,10 +85,11 @@ Each area lives in its own repository for keyword discoverability; this page is 
 - **GeeTest**: v4 icon click low NCC / stretch / `forbidden`; v3 word click `click_w` / 2–4 prompt chars → [geetest-captcha-pure-protocol](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - **Douyin Qishen**: `x-gorgon` 8404 mismatch; `q + cp` signing; 40.8 → 41.6 changes; `x-medusa` alignment → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - **Douyin slider**: App / Web pure protocol + environment patching; `5014` / VerifyErr / environment field mismatch / version differences → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
+- **TikTok slider**: App 1233 / H5 1128 / Web Shop; `500 VerifyErr` / `captchaBody` / gap off by a few pixels / Web `X-Bogus` / environment mismatch → [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web)
 
 ### Keywords
 
-`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `environment patching` · `pure Python` · `reverse engineering` · `fingerprint`
+`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `TikTok slider` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `environment patching` · `pure Python` · `reverse engineering` · `fingerprint`
 
 ### More repositories
 
