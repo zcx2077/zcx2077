@@ -8,13 +8,13 @@
 
 > Web 风控 / 验证码协议研究，喜欢把“必须跑浏览器”的流程压成纯 Python。
 
-- 关注方向：Imperva reese84、Akamai Bot Manager、GeeTest（v3 / v4）、抖音七神、抖音滑块（App / Web）、TikTok 滑块（App / Web）
+- 关注方向：Imperva reese84、Akamai Bot Manager、GeeTest（v3 / v4）、抖音七神、抖音滑块（App / Web）、TikTok 滑块（App / Web）、航空航司爬虫 / 航班数据采集
 - 技术偏好：能纯协议就不上浏览器；重协议还原、指纹一致性、稳定性与延迟
-- 技术交流：QQ `262076739`（备注 GitHub 即可）
+- 技术交流：QQ `262076739`（备注 GitHub 即可）· Telegram [bibilabu4399](https://t.me/bibilabu4399)
 
 ### 专题仓库
 
-内容按方向拆成 6 个独立仓库，方便按关键词检索；本页作为统一入口。
+内容按方向拆成 7 个独立仓库，方便按关键词检索；本页作为统一入口。
 
 | 方向 | 仓库 | 你会看到 |
 |---|---|---|
@@ -24,6 +24,7 @@
 | 抖音七神 | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404、`x-helios`、`x-medusa` 端到端纯算，真机逐字节对齐 |
 | 抖音滑块 | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web 双端纯算 + 补环境：BdTuring / rmc-captcha 协议、环境字段对齐、`captchaBody` |
 | TikTok 滑块 | [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web) | App OEC / H5 1128 / Web Shop 三路纯算 + 补环境、`captchaBody`、缺口识别、单发 ~1.5–2.2s |
+| 航空航司爬虫 | [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler) | 航班时刻 / 动态 / 运价 / 舱位 / 退改签规则；静态页、动态页、公开 API、文件同步；清洗成 Excel / CSV / API / 看板 |
 
 ### 常见问题入口
 
@@ -33,10 +34,11 @@
 - **抖音七神**：`x-gorgon` 8404 对不上；`q + cp` 签名；40.8 → 41.6 升级差异；`x-medusa` 对齐 → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - **抖音滑块**：App / Web 双端均为纯算 + 补环境；`5014` / `VerifyErr` / 环境字段不一致 / 版本差异 → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
 - **TikTok 滑块**：App 1233 / H5 1128 / Web Shop；`500 VerifyErr` / `captchaBody` / 缺口偏几像素 / Web `X-Bogus` / 环境字段不一致 → [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web)
+- **航空航司爬虫**：航班时刻 / 动态 / 运价 / 舱位 / 退改签规则；静态页 / 动态渲染页 / 公开 API / 文件同步；航司国际站 reese84 / Akamai / Cloudflare → [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 
 ### 关键词
 
-`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `TikTok 滑块` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `补环境` · `pure Python` · `reverse engineering` · `环境指纹`
+`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `TikTok 滑块` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `航空航司爬虫` · `航司爬虫` · `航班数据` · `航班动态` · `运价` · `舱位` · `补环境` · `pure Python` · `reverse engineering` · `环境指纹`
 
 ### 更多项目
 
@@ -50,6 +52,7 @@
 如果你也在做类似方向，欢迎交流思路和踩坑：
 
 - QQ：**262076739**（备注 GitHub 即可）
+- Telegram：[bibilabu4399](https://t.me/bibilabu4399)
 - 可以聊：协议还原思路、指纹对照方法、识别算法、稳定性 / 并发经验
 - 不公开：核心实现代码、密钥、可直接复用的成品
 
@@ -61,9 +64,9 @@
 
 > Web risk-control / CAPTCHA protocol research. I like turning workflows that "require a browser" into pure Python.
 
-- Focus: Imperva reese84, Akamai Bot Manager, GeeTest (v3 / v4), Douyin "Qishen" signing, Douyin slider (App / Web), TikTok slider (App / Web)
+- Focus: Imperva reese84, Akamai Bot Manager, GeeTest (v3 / v4), Douyin "Qishen" signing, Douyin slider (App / Web), TikTok slider (App / Web), airline flight data crawler
 - Preferences: pure protocol over browser; care about protocol fidelity, fingerprint consistency, stability, and latency
-- Technical exchange: QQ `262076739` (just mention GitHub)
+- Technical exchange: QQ `262076739` (just mention GitHub) · Telegram [bibilabu4399](https://t.me/bibilabu4399)
 
 ### Topic repositories
 
@@ -77,6 +80,7 @@ Each area lives in its own repository for keyword discoverability; this page is 
 | Douyin Qishen | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404, `x-helios`, `x-medusa` end-to-end pure Python, byte-for-byte device alignment |
 | Douyin slider | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web: pure protocol + environment patching; BdTuring / rmc-captcha, environment fields, captchaBody |
 | TikTok slider | [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web) | App OEC / H5 1128 / Web Shop pure protocol + environment patching, captchaBody, gap detection, ~1.5–2.2s single shot |
+| Airline crawler | [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler) | Flight schedules / status / fares / cabins / refund rules; static pages, dynamic pages, public APIs, file sync; cleaned to Excel / CSV / API / dashboard |
 
 ### Quick problem index
 
@@ -86,10 +90,11 @@ Each area lives in its own repository for keyword discoverability; this page is 
 - **Douyin Qishen**: `x-gorgon` 8404 mismatch; `q + cp` signing; 40.8 → 41.6 changes; `x-medusa` alignment → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - **Douyin slider**: App / Web pure protocol + environment patching; `5014` / VerifyErr / environment field mismatch / version differences → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
 - **TikTok slider**: App 1233 / H5 1128 / Web Shop; `500 VerifyErr` / `captchaBody` / gap off by a few pixels / Web `X-Bogus` / environment mismatch → [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web)
+- **Airline crawler**: flight schedules / status / fares / cabins / refund rules; static pages / dynamic rendered pages / public APIs / file sync; airline international sites with reese84 / Akamai / Cloudflare → [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 
 ### Keywords
 
-`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `TikTok slider` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `environment patching` · `pure Python` · `reverse engineering` · `fingerprint`
+`reese84` · `Imperva Incapsula` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `TikTok slider` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `airline crawler` · `flight crawler` · `flight data` · `flight status` · `airfare` · `cabin` · `environment patching` · `pure Python` · `reverse engineering` · `fingerprint`
 
 ### More repositories
 
@@ -103,6 +108,7 @@ Each area lives in its own repository for keyword discoverability; this page is 
 If you're working on similar problems, feel free to exchange ideas and pitfalls:
 
 - QQ: **262076739** (just mention GitHub)
+- Telegram: [bibilabu4399](https://t.me/bibilabu4399)
 - Happy to discuss: protocol restoration approaches, fingerprint comparison methods, recognition algorithms, stability / concurrency experience
 - Not shared: core implementation code, keys, or ready-to-use end products
 
