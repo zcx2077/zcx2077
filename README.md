@@ -8,13 +8,13 @@
 
 > Web 风控 / 验证码协议研究，喜欢把“必须跑浏览器”的流程压成纯 Python。
 
-- 关注方向：Imperva reese84（含 Safeway 案例）、Akamai Bot Manager、验证码点选（极验 GeeTest / 网易易盾 / 腾讯验证码：文字点选、图标点选、六宫格）、hCaptcha（Steam 注册 / Steam 申诉 / Stripe）、京东拼图滑块（PC 端 / M 端 m.jd.com）、抖音七神、抖音滑块（App / Web）、TikTok 滑块（App / Web）、航空航司爬虫 / 航班数据采集
+- 关注方向：Imperva reese84（含 Safeway 案例）、Akamai Bot Manager、验证码点选（极验 GeeTest / 网易易盾 / 腾讯验证码：文字点选、图标点选、六宫格）、hCaptcha（Steam 注册 / Steam 申诉 / Stripe）、京东拼图滑块（PC 端 / M 端 m.jd.com）、抖音七神、抖音滑块（App / Web）、TikTok Android 六神（47.7.1）、TikTok 滑块（App / Web）、航空航司爬虫 / 航班数据采集
 - 技术偏好：能纯协议就不上浏览器；重协议还原、指纹一致性、稳定性与延迟
 - 技术交流：QQ `262076739`（备注 GitHub 即可）· Telegram [bibilabu4399](https://t.me/bibilabu4399)
 
 ### 专题仓库
 
-内容按方向拆成 11 个独立仓库，方便按关键词检索；本页作为统一入口。
+内容按方向拆成 12 个独立仓库，方便按关键词检索；本页作为统一入口。
 
 | 方向 | 仓库 | 你会看到 |
 |---|---|---|
@@ -28,6 +28,7 @@
 | 抖音七神 | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404、`x-helios`、`x-medusa` 端到端纯算，真机逐字节对齐 |
 | 抖音滑块 | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web 双端纯算 + 补环境：BdTuring / rmc-captcha 协议、环境字段对齐、`captchaBody` |
 | TikTok 滑块 | [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web) | App OEC / H5 1128 / Web Shop 三路纯算 + 补环境、`captchaBody`、缺口识别、单发 ~1.5–2.2s |
+| TikTok 六神（Android App） | [TikTok-App-Signature-Suite-Pure-Python](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python) | Android 47.7.1 / aid=1233、`libmetasec_ov.so` v05.03.04-ov-android、passport 接口六类签名头纯算、pb f7/f8 与 UA 版本锚定、纯 Python 可并发 |
 | 航空航司爬虫 | [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler) | 航班时刻 / 动态 / 运价 / 舱位 / 退改签规则；静态页、动态页、公开 API、文件同步；清洗成 Excel / CSV / API / 看板 |
 
 ### 常见问题入口
@@ -42,15 +43,15 @@
 - **抖音七神**：`x-gorgon` 8404 对不上；`q + cp` 签名；40.8 → 41.6 升级差异；`x-medusa` 对齐 → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - **抖音滑块**：App / Web 双端均为纯算 + 补环境；`5014` / `VerifyErr` / 环境字段不一致 / 版本差异 → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
 - **TikTok 滑块**：App 1233 / H5 1128 / Web Shop；`500 VerifyErr` / `captchaBody` / 缺口偏几像素 / Web `X-Bogus` / 环境字段不一致 → [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web)
+- **TikTok Android 六神**：47.7.1 `X-Gorgon` / `X-Argus` 对不上；换版本签名失效；pb f7/f8 与 UA 没同步；`libmetasec_ov.so` v05.03.04；passport 接口签名头取舍 → [TikTok-App-Signature-Suite-Pure-Python](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
 - **航空航司爬虫**：航班时刻 / 动态 / 运价 / 舱位 / 退改签规则；静态页 / 动态渲染页 / 公开 API / 文件同步；航司国际站 reese84 / Akamai / Cloudflare → [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 
 ### 关键词
 
-`reese84` · `Imperva Incapsula` · `Safeway` · `Safeway reese84` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `网易易盾` · `易盾` · `NetEase Yidun` · `Yidun` · `type=3` · `type=7` · `腾讯验证码` · `Tencent Captcha` · `TCaptcha` · `六宫格` · `语义点选` · `点选验证码` · `click captcha` · `hCaptcha` · `hCaptcha Enterprise` · `hsw` · `Steam 注册验证码` · `Steam 申诉` · `Stripe 验证码` · `补环境` · `京东拼图滑块` · `京东滑块` · `JD puzzle slider` · `jcap` · `m.jd.com` · `PC 端` · `M 端` · `缺口识别` · `京东验证码` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `TikTok 滑块` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `航空航司爬虫` · `航司爬虫` · `航班数据` · `航班动态` · `运价` · `舱位` · `补环境` · `pure Python` · `reverse engineering` · `环境指纹`
+`reese84` · `Imperva Incapsula` · `Safeway` · `Safeway reese84` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `极验` · `图标点选` · `文字点选` · `click_w` · `网易易盾` · `易盾` · `NetEase Yidun` · `Yidun` · `type=3` · `type=7` · `腾讯验证码` · `Tencent Captcha` · `TCaptcha` · `六宫格` · `语义点选` · `点选验证码` · `click captcha` · `hCaptcha` · `hCaptcha Enterprise` · `hsw` · `Steam 注册验证码` · `Steam 申诉` · `Stripe 验证码` · `补环境` · `京东拼图滑块` · `京东滑块` · `JD puzzle slider` · `jcap` · `m.jd.com` · `PC 端` · `M 端` · `缺口识别` · `京东验证码` · `抖音七神` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `抖音滑块` · `BdTuring` · `rmc-captcha` · `TikTok 滑块` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `TikTok 六神` · `TikTok 47.7.1` · `TikTok Android 六神` · `X-Gorgon` · `X-Argus` · `X-Ladon` · `libmetasec_ov.so` · `v05.03.04-ov-android` · `passport` · `aid=1233` · `com.zhiliaoapp.musically` · `航空航司爬虫` · `航司爬虫` · `航班数据` · `航班动态` · `运价` · `舱位` · `补环境` · `pure Python` · `reverse engineering` · `环境指纹`
 
 ### 更多项目
 
-- [TikTok App Signature Suite（纯 Python）](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
 - [抖音 Web 算法 / 滑块 / 点选相关](https://github.com/zcx2077/-DouyinSpider-DouyinAutomation-DouyinVideoBot-DouyinInteractionTool-DouyinLiveDanmuCollector-Do)
 - [抖音 3.5.77 滑块逆向](https://github.com/zcx2077/-3.5.77-)
 - [抖音协议合集（登录 / 评论 / 弹幕 / 发布等）](https://github.com/zcx2077/-)
@@ -72,7 +73,7 @@
 
 > Web risk-control / CAPTCHA protocol research. I like turning workflows that "require a browser" into pure Python.
 
-- Focus: Imperva reese84 (including the Safeway case), Akamai Bot Manager, click CAPTCHA (GeeTest / NetEase Yidun / Tencent: word click, icon click, six-grid), hCaptcha (Steam sign-up / Steam appeal / Stripe), JD puzzle slider (PC / M-site m.jd.com), Douyin "Qishen" signing, Douyin slider (App / Web), TikTok slider (App / Web), airline flight data crawler
+- Focus: Imperva reese84 (including the Safeway case), Akamai Bot Manager, click CAPTCHA (GeeTest / NetEase Yidun / Tencent: word click, icon click, six-grid), hCaptcha (Steam sign-up / Steam appeal / Stripe), JD puzzle slider (PC / M-site m.jd.com), Douyin "Qishen" signing, Douyin slider (App / Web), TikTok Android six-header signing (47.7.1), TikTok slider (App / Web), airline flight data crawler
 - Preferences: pure protocol over browser; care about protocol fidelity, fingerprint consistency, stability, and latency
 - Technical exchange: QQ `262076739` (just mention GitHub) · Telegram [bibilabu4399](https://t.me/bibilabu4399)
 
@@ -92,6 +93,7 @@ Each area lives in its own repository for keyword discoverability; this page is 
 | Douyin Qishen | [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python) | `x-gorgon` 8404, `x-helios`, `x-medusa` end-to-end pure Python, byte-for-byte device alignment |
 | Douyin slider | [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web) | App / Web: pure protocol + environment patching; BdTuring / rmc-captcha, environment fields, captchaBody |
 | TikTok slider | [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web) | App OEC / H5 1128 / Web Shop pure protocol + environment patching, captchaBody, gap detection, ~1.5–2.2s single shot |
+| TikTok six-header signing (Android App) | [TikTok-App-Signature-Suite-Pure-Python](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python) | Android 47.7.1 / aid=1233, `libmetasec_ov.so` v05.03.04-ov-android, six-header pure-Python signing for `passport` endpoints, pb f7/f8 and UA version anchor, pure Python with concurrency |
 | Airline crawler | [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler) | Flight schedules / status / fares / cabins / refund rules; static pages, dynamic pages, public APIs, file sync; cleaned to Excel / CSV / API / dashboard |
 
 ### Quick problem index
@@ -106,15 +108,15 @@ Each area lives in its own repository for keyword discoverability; this page is 
 - **Douyin Qishen**: `x-gorgon` 8404 mismatch; `q + cp` signing; 40.8 → 41.6 changes; `x-medusa` alignment → [douyin-qishen-pure-python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - **Douyin slider**: App / Web pure protocol + environment patching; `5014` / VerifyErr / environment field mismatch / version differences → [douyin-slider-app-web](https://github.com/zcx2077/douyin-slider-app-web)
 - **TikTok slider**: App 1233 / H5 1128 / Web Shop; `500 VerifyErr` / `captchaBody` / gap off by a few pixels / Web `X-Bogus` / environment mismatch → [tiktok-slider-app-web](https://github.com/zcx2077/tiktok-slider-app-web)
+- **TikTok Android six-header signing**: 47.7.1 `X-Gorgon` / `X-Argus` mismatch; signatures break after switching versions; pb f7/f8 and UA out of sync; `libmetasec_ov.so` v05.03.04; header selection for `passport` endpoints → [TikTok-App-Signature-Suite-Pure-Python](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
 - **Airline crawler**: flight schedules / status / fares / cabins / refund rules; static pages / dynamic rendered pages / public APIs / file sync; airline international sites with reese84 / Akamai / Cloudflare → [airline-flight-data-crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 
 ### Keywords
 
-`reese84` · `Imperva Incapsula` · `Safeway` · `Safeway reese84` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Yidun` · `NetEase Yidun` · `type=3` · `type=7` · `Tencent Captcha` · `TCaptcha` · `six-grid` · `semantic click` · `click captcha` · `hCaptcha` · `hCaptcha Enterprise` · `hsw` · `Steam CAPTCHA` · `Steam appeal` · `Stripe CAPTCHA` · `environment patching` · `JD puzzle slider` · `JD CAPTCHA` · `jcap` · `m.jd.com` · `PC` · `M-site` · `gap detection` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `TikTok slider` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `airline crawler` · `flight crawler` · `flight data` · `flight status` · `airfare` · `cabin` · `environment patching` · `pure Python` · `reverse engineering` · `fingerprint`
+`reese84` · `Imperva Incapsula` · `Safeway` · `Safeway reese84` · `Akamai Bot Manager` · `_abck` · `sensor_data` · `dvc` · `GeeTest` · `icon click` · `word click` · `click_w` · `Yidun` · `NetEase Yidun` · `type=3` · `type=7` · `Tencent Captcha` · `TCaptcha` · `six-grid` · `semantic click` · `click captcha` · `hCaptcha` · `hCaptcha Enterprise` · `hsw` · `Steam CAPTCHA` · `Steam appeal` · `Stripe CAPTCHA` · `environment patching` · `JD puzzle slider` · `JD CAPTCHA` · `jcap` · `m.jd.com` · `PC` · `M-site` · `gap detection` · `Douyin Qishen` · `x-gorgon` · `x-argus` · `x-helios` · `x-medusa` · `Douyin slider` · `BdTuring` · `rmc-captcha` · `TikTok slider` · `OEC captcha` · `captchaBody` · `H5 1128` · `X-Bogus` · `TikTok six-header signing` · `TikTok Android` · `TikTok 47.7.1` · `X-Gorgon` · `X-Argus` · `X-Ladon` · `libmetasec_ov.so` · `v05.03.04-ov-android` · `passport` · `aid=1233` · `com.zhiliaoapp.musically` · `airline crawler` · `flight crawler` · `flight data` · `flight status` · `airfare` · `cabin` · `environment patching` · `pure Python` · `reverse engineering` · `fingerprint`
 
 ### More repositories
 
-- [TikTok App Signature Suite (pure Python)](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
 - [Douyin Web algorithms / slider / click captcha](https://github.com/zcx2077/-DouyinSpider-DouyinAutomation-DouyinVideoBot-DouyinInteractionTool-DouyinLiveDanmuCollector-Do)
 - [Douyin 3.5.77 slider reverse engineering](https://github.com/zcx2077/-3.5.77-)
 - [Douyin protocol collection (login / comments / danmaku / publish, etc.)](https://github.com/zcx2077/-)
